@@ -509,3 +509,4 @@ export DEBUG=1
 
 For technical support or questions about the Resume Analysis API, please contact the development team or refer to the main API documentation.
 # talent_fit_AI
+# talent_fit_AI
